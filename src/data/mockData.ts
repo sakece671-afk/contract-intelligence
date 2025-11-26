@@ -6,7 +6,7 @@ export interface User {
   name: string;
   role: string;
   email: string;
-  avatar: string;
+  avatar?: string;
   department: string;
   phone?: string;
 }

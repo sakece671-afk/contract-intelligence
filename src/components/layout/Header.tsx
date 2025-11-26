@@ -100,7 +100,7 @@ const Header: React.FC<HeaderProps> = ({
                   <User className="w-4 h-4 text-gray-600" />
                 </div>
                 <span className="hidden sm:block text-sm font-medium text-gray-700">
-                  {user.name.split(' ')[0]}
+                  {user?.name?.split(' ')[0]}
                 </span>
               </Button>
 

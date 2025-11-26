@@ -65,7 +65,7 @@ const Sidebar: React.FC<SidebarProps> = ({
       {/* Sidebar */}
       <div
         className={cn(
-          'fixed top-0 left-0 z-50 h-full bg-white border-r border-gray-200 transition-transform duration-300 ease-in-out md:relative md:translate-x-0',
+          'fixed top-0 left-0 z-50 h-full bg-white border-r border-gray-200 transition-transform duration-300 ease-in-out  md:translate-x-0',
           isOpen ? 'translate-x-0' : '-translate-x-full',
           'w-64 md:w-64',
           className
@@ -123,15 +123,15 @@ const Sidebar: React.FC<SidebarProps> = ({
           <div className="flex items-center space-x-3">
             <div className="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center">
               <span className="text-sm font-medium text-gray-700">
-                {user.avatar}
+                {user?.avatar}
               </span>
             </div>
             <div className="flex-1 min-w-0">
               <p className="text-sm font-medium text-gray-900 truncate">
-                {user.name}
+                {user?.name}
               </p>
               <p className="text-xs text-gray-500 truncate">
-                {user.role}
+                {user?.role}
               </p>
             </div>
           </div>

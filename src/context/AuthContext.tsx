@@ -33,16 +33,19 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
     // In a real app, this would check for stored tokens/credentials
     const initializeAuth = async () => {
       try {
-        const storedUser = localStorage.getItem('auth-user');
-        if (storedUser) {
-          setUser(JSON.parse(storedUser));
-          setIsAuthenticated(true);
-        } else {
-          // Auto-login with demo user for development
+        // const storedUser = localStorage.getItem('auth-user');
+        // if (storedUser) {
+        //   setUser(JSON.parse(storedUser));
+        //   setIsAuthenticated(true);
+        // } else {
+        //   // Auto-login with demo user for development
+        //   setUser(dashboardData.user);
+        //   setIsAuthenticated(true);
+        //   localStorage.setItem('auth-user', JSON.stringify(dashboardData.user));
+        // }
           setUser(dashboardData.user);
           setIsAuthenticated(true);
           localStorage.setItem('auth-user', JSON.stringify(dashboardData.user));
-        }
       } catch (error) {
         console.error('Failed to initialize auth:', error);
       }

@@ -21,7 +21,7 @@ const MainLayout: React.FC<MainLayoutProps> = ({ user }) => {
         user={user}
         isOpen={isSidebarOpen}
         onToggle={handleSidebarToggle}
-        className="fixed md:relative"
+        // className="fixed md:relative"
       />
 
       <div className="md:ml-64">
