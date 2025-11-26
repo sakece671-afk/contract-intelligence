@@ -462,18 +462,7 @@ export const vendors: Vendor[] = [
         }
       ],
       comments: [
-        {
-          id: "comment-001",
-          requirement: "SOC 2 Type II Certification",
-          comment: "Vendor confirmed they can upgrade to Type II certification within 30 days",
-          resolved: true
-        },
-        {
-          id: "comment-002",
-          requirement: "24/7 Crisis Hotline with <5 min response",
-          comment: "Clarification received on rural response time expectations",
-          resolved: true
-        }
+        
       ],
       commitments: [
         {

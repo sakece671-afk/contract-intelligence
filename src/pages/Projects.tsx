@@ -2,7 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Plus, Grid, List } from 'lucide-react';
 import ProjectCard from '../components/projects/ProjectCard';
-import ProjectFilters from '../components/projects/ProjectFilters';
+import  ProjectFilters from '../components/projects/ProjectFilters';
 import Button from '../components/common/Button';
 import Card, { CardHeader, CardTitle, CardContent } from '../components/common/Card';
 import { projects } from '../data/mockData';

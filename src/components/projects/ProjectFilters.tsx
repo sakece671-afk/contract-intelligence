@@ -16,7 +16,7 @@ interface ProjectFiltersProps {
   className?: string;
 }
 
-interface ProjectFilters {
+export interface ProjectFilters {
   query: string;
   status: string[];
   programAreas: string[];
